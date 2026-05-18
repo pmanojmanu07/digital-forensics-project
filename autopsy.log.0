@@ -1,0 +1,795 @@
+2026-04-14 09:37:28.481 org.sleuthkit.autopsy.centralrepository.datamodel.RdbmsCentralRepo upgradeSchema
+INFO: Central Repository is up to date
+2026-04-14 09:37:28.829 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-04-14 09:37:28.833 org.sleuthkit.autopsy.keywordsearch.Server startLocalSolr
+INFO: New Solr process PID: []
+2026-04-14 09:37:28.834 org.sleuthkit.autopsy.keywordsearch.Server startLocalSolr
+INFO: Starting local Solr SOLR8 server
+2026-04-14 09:37:28.838 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-04-14 09:37:28.839 org.sleuthkit.autopsy.keywordsearch.Server startLocalSolr
+INFO: Local Solr SOLR8 server is already running
+2026-04-14 09:37:28.842 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-04-14 09:37:30.446 org.sleuthkit.autopsy.texttranslation.translators.GoogleTranslator loadTranslator
+INFO: No credentials file has been provided for Google Translator
+2026-04-14 09:37:30.446 org.sleuthkit.autopsy.texttranslation.translators.GoogleTranslator loadTranslator
+WARNING: Credentials were not successfully made, no translations will be available from the GoogleTranslator
+2026-04-14 09:37:30.528 org.sleuthkit.autopsy.keywordsearch.Server$Collection <init>
+INFO: Using Solr document queue size = 30
+2026-04-14 09:37:31.715 org.sleuthkit.autopsy.imagegallery.datamodel.DrawableDB setPragmas
+INFO: sqlite-jdbc version 3.49.1.0 loaded in native mode
+2026-04-14 09:37:32.201 org.sleuthkit.autopsy.casemodule.Case openAsCurrentCase
+INFO: Opened syn 606 (syn_606_20260410_183344) in C:\forensic\syn 606 as the current case
+2026-04-14 09:37:32.201 org.sleuthkit.autopsy.progress.LoggingProgressIndicator progress
+INFO: Retrieving images for case: autopsy.db...
+2026-04-14 09:37:32.204 org.sleuthkit.autopsy.progress.LoggingProgressIndicator progress
+INFO: Opening all filesystems for image: Report.001...
+2026-04-14 09:37:33.941 org.sleuthkit.autopsy.corecomponents.DataContentViewerHex <init>
+INFO: Created HexView instance: org.sleuthkit.autopsy.corecomponents.DataContentViewerHex[,0,0,0x0,invalid,layout=javax.swing.GroupLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=java.awt.Dimension[width=100,height=58]]
+2026-04-14 09:37:35.342 org.sleuthkit.autopsy.contentviewers.MediaFileViewer <init>
+INFO: Created MediaView instance: org.sleuthkit.autopsy.contentviewers.MediaFileViewer[,0,0,0x0,invalid,layout=java.awt.CardLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-04-14 09:37:37.09 org.sleuthkit.autopsy.contentviewers.FileViewer <init>
+INFO: Created ApplicationContentViewer instance: org.sleuthkit.autopsy.contentviewers.FileViewer[,0,0,0x0,invalid,layout=javax.swing.OverlayLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-04-14 09:37:37.539 org.sleuthkit.autopsy.corecomponents.DataContentTopComponent <init>
+INFO: Created DataContentTopComponent instance: org.sleuthkit.autopsy.corecomponents.DataContentTopComponent[Data Content,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=256,maximumSize=,minimumSize=,preferredSize=]
+2026-04-14 09:38:10.918 org.sleuthkit.autopsy.coreutils.StringExtract$StringExtractUnicodeTable init
+INFO: initialized, unicode table loaded
+2026-04-14 09:42:46.247 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 5)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.247 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 2)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.247 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 14)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.247 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 11)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.248 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 4)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.248 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 4)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.248 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597552138)) (tsk_fs_attr_read_type: offset: 15597552138  Len: 4)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.248 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 2)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.248 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 2)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.248 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 2)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.248 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 4)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.248 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 4)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.248 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 4)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.248 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 4)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.248 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 4)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.249 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 4)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.249 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 4)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.249 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 4)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.249 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 4)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.25 org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature containedIn
+WARNING: Error reading from file with objId = 279
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551624)) (tsk_fs_attr_read_type: offset: 15597551624  Len: 24)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType$Signature.containedIn(FileType.java:352)
+	org.sleuthkit.autopsy.modules.filetypeid.FileType.matches(FileType.java:138)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.detectAutopsyDefinedType(FileTypeDetector.java:393)
+	org.sleuthkit.autopsy.modules.filetypeid.FileTypeDetector.getMIMEType(FileTypeDetector.java:231)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.ableToExtractTextFromFile(ExtractedTextViewer.java:513)
+	org.sleuthkit.autopsy.keywordsearch.ExtractedTextViewer.isSupported(ExtractedTextViewer.java:397)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel$UpdateWrapper.isSupported(TextContentViewerPanel.java:291)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewerPanel.isPreffered(TextContentViewerPanel.java:112)
+	org.sleuthkit.autopsy.contentviewers.textcontentviewer.TextContentViewer.isPreferred(TextContentViewer.java:107)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$UpdateWrapper.isPreferred(DataContentPanel.java:252)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:293)
+	org.sleuthkit.autopsy.corecomponents.DataContentPanel$DataContentPanelWorker.doInBackground(DataContentPanel.java:268)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:42:46.267 org.sleuthkit.autopsy.corecomponents.DataContentViewerHex$HexWorker doInBackground
+WARNING: Error while trying to show the hex content.
+org.sleuthkit.datamodel.TskCoreException: Error reading image file (tsk_fs_read: Offset is too large for image: 15597551616)) (tsk_fs_attr_read_type: offset: 15597551616  Len: 16384)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFileNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.readFile(SleuthkitJNI.java:1540)
+	org.sleuthkit.datamodel.FsContent.readInt(FsContent.java:194)
+	org.sleuthkit.datamodel.AbstractFile.read(AbstractFile.java:1140)
+	org.sleuthkit.autopsy.corecomponents.DataContentViewerHex$HexWorker.doInBackground(DataContentViewerHex.java:616)
+	org.sleuthkit.autopsy.corecomponents.DataContentViewerHex$HexWorker.doInBackground(DataContentViewerHex.java:597)
+	java.desktop/javax.swing.SwingWorker$1.call(SwingWorker.java:304)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.desktop/javax.swing.SwingWorker.run(SwingWorker.java:343)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-04-14 09:46:32.394 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20238687.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:46:32.395 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20238687.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:46:55.32 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237822.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:46:55.329 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237822.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:47:04.923 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237722.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:47:04.931 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237722.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:47:15.653 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237265.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:47:15.666 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237265.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:47:37.656 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20235345.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:47:37.67 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20235345.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:47:48.016 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20233559.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:47:48.024 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20233559.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:48:04.771 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232683.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:48:04.777 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232683.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:48:22.845 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232131.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:48:22.852 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232131.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:48:37.103 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232116.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:48:37.109 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232116.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:48:49.414 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20231459.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:48:49.422 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20231459.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:48:50.257 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20231322.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:48:50.266 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20231322.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:49:10.865 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20239950.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:49:10.874 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20239950.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:49:27.06 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20239495.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:49:27.069 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20239495.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:49:37.192 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20238773.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:49:37.2 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20238773.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:49:50.883 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20238650.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:49:50.887 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20238650.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:49:59.503 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20238418.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:49:59.511 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20238418.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:50:11.946 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237822.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:50:11.952 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237822.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:50:35.909 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237314.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:50:35.912 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237314.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:50:58.243 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237281.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:50:58.251 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237281.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:51:22.722 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237265.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:51:22.728 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237265.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:51:52.611 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20236574.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:51:52.615 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20236574.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:52:01.996 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237265.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:52:02.001 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20237265.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:52:05.846 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20236574.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:52:05.853 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20236574.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:52:26.437 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20236308.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:52:26.446 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20236308.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:53:05.35 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20236055.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:53:05.357 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20236055.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:53:19.583 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20235967.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:53:19.587 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20235967.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:53:33.132 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20235451.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:53:33.139 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20235451.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:53:49.542 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20235358.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:53:49.549 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20235358.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:54:08.545 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20235345.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:54:08.549 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20235345.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:54:20.191 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20235173.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:54:20.205 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20235173.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:54:38.122 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20234948.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:54:38.129 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20234948.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:54:50.879 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20234846.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:54:50.885 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20234846.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:54:52.002 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20234899.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:54:52.008 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20234899.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:55:03.727 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20234846.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:55:03.732 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20234846.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:55:18.667 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20234695.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:55:18.673 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20234695.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:55:28.868 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20233769.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:55:28.872 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20233769.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:55:41.174 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20233633.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:55:41.181 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20233633.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:55:57.445 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20233769.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:55:57.451 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20233769.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:56:01.282 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20233633.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:56:01.287 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20233633.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:56:11.243 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20233559.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:56:11.25 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20233559.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:57:39.204 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20233105.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:57:39.209 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20233105.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:58:42.026 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232840.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:58:42.031 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232840.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:58:56.862 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232822.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:58:56.869 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232822.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:59:16.427 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232690.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:59:16.434 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232690.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:59:30.21 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232683.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:59:30.213 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232683.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:59:49.278 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232157.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 09:59:49.286 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232157.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:00:08.669 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20231459.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:00:08.674 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20231459.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:00:10.193 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232131.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:00:10.199 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232131.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:00:19.825 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232116.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:00:19.831 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20232116.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:00:28.669 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20231459.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:00:28.674 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20231459.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:00:44.828 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20231322.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:00:44.838 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20231322.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:01:21.434 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20230633.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:01:21.437 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20230633.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:01:34.912 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20230606.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:01:34.918 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20230606.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:01:43.763 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20230285.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:01:43.77 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20230285.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:01:52.996 org.sleuthkit.autopsy.coreutils.ImageUtils getImageProperty
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20230191.jpg: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:01:53.002 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase failed
+WARNING: ImageIO could not read /img_Report.001/vol_vol2/Photos/IMG_20230191.jpg.  It may be unsupported or corrupt: javax.imageio.IIOException: No SOF segment in stream
+2026-04-14 10:13:43.868 org.sleuthkit.autopsy.keywordsearch.Server stopLocalSolr
+INFO: Stopping Solr 8 server
+2026-04-14 10:13:43.868 org.sleuthkit.autopsy.keywordsearch.Server runLocalSolr8ControlCommand
+INFO: Setting Solr 8 directory: C:\Program Files\Autopsy-4.22.1\autopsy\solr
+2026-04-14 10:13:43.868 org.sleuthkit.autopsy.keywordsearch.Server runLocalSolr8ControlCommand
+INFO: Running Solr 8 command: [C:\Program Files\Autopsy-4.22.1\autopsy\solr\bin\autopsy-solr.cmd, stop, -k, jjk#09s, -p, 23232] from C:\Program Files\Autopsy-4.22.1\autopsy\solr
+2026-04-14 10:13:43.913 org.sleuthkit.autopsy.keywordsearch.Server runLocalSolr8ControlCommand
+INFO: Finished running Solr 8 command
+2026-04-14 10:13:43.913 org.sleuthkit.autopsy.keywordsearch.Server stopLocalSolr
+INFO: Waiting for Solr server to stop
+2026-04-14 10:13:44.766 org.sleuthkit.autopsy.keywordsearch.Server stopLocalSolr
+INFO: Finished stopping Solr server
+2026-04-14 10:13:44.766 org.sleuthkit.autopsy.core.Installer <init>
+INFO: core installer created
+2026-04-14 10:13:44.817 org.sleuthkit.autopsy.casemodule.Case closeCurrentCase
+INFO: Closing current case syn 606 (syn_606_20260410_183344) in C:\forensic\syn 606
+2026-04-14 10:13:46.825 org.sleuthkit.autopsy.imagegallery.ImageGalleryController shutDown
+INFO: Shutting down image gallery controller for case syn 606 (syn_606_20260410_183344)
+2026-04-14 10:13:46.835 org.sleuthkit.autopsy.imagegallery.datamodel.DrawableDB close
+INFO: Closing the drawable.db
+2026-04-14 10:13:46.835 org.sleuthkit.autopsy.imagegallery.ImageGalleryController shutDown
+INFO: Completed shut down of image gallery controller for case syn 606 (syn_606_20260410_183344)

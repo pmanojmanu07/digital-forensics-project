@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AutopsyCase>
+  <SchemaVersion>6.0</SchemaVersion>
+  <CreatedDate>2026/04/10 18:33:44 (IST)</CreatedDate>
+  <ModifiedDate>2026/04/10 18:33:49 (IST)</ModifiedDate>
+  <CreatedByAutopsyVersion>4.22.1</CreatedByAutopsyVersion>
+  <SavedByAutopsyVersion>4.22.1</SavedByAutopsyVersion>
+  <Case>
+    <Name>syn_606_20260410_183344</Name>
+    <DisplayName>syn 606</DisplayName>
+    <Number>1947</Number>
+    <Examiner>Manoj</Examiner>
+    <ExaminerPhone>93472281675</ExaminerPhone>
+    <ExaminerEmail>pmanoj06@gmail.com</ExaminerEmail>
+    <CaseNotes/>
+    <CaseType>Single-user case</CaseType>
+    <Database/>
+    <CaseDatabase>autopsy.db</CaseDatabase>
+    <TextIndex/>
+  </Case>
+  <ContentProvider>
+    <Name/>
+  </ContentProvider>
+  <OriginalCase/>
+</AutopsyCase>
